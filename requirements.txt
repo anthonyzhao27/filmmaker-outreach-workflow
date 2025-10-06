@@ -1,0 +1,12 @@
+requests
+tenacity
+geocoder
+python-dotenv
+pytest
+langchain-perplexity
+pydantic
+langchain
+langchain-community
+langchain-openai
+tavily-python
+
